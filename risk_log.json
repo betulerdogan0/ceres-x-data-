@@ -90,5 +90,6 @@
   {"tarih": "04.12.2026", "sicaklik_min": 7.5, "sicaklik_max": 16.6, "nem_yuzde": 73, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 0.405},
   {"tarih": "05.12.2026", "sicaklik_min": 8.9, "sicaklik_max": 16.2, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 2.98},
   {"tarih": "06.12.2026", "sicaklik_min": 0.9, "sicaklik_max": 12, "nem_yuzde": 71, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -3.945},
-  {"tarih": "07.12.2026", "sicaklik_min": 0.1, "sicaklik_max": 10, "nem_yuzde": 49, "don_durumu": "İZLE (Portakal, min 0.1°C gece, ADVEKTİF)", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.57}
+  {"tarih": "07.12.2026", "sicaklik_min": 0.1, "sicaklik_max": 10, "nem_yuzde": 49, "don_durumu": "İZLE (Portakal, min 0.1°C gece, ADVEKTİF)", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.57},
+  {"tarih": "08.12.2026", "sicaklik_min": 1.6, "sicaklik_max": 11.2, "nem_yuzde": 51, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.495}
 ]
