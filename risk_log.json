@@ -92,5 +92,6 @@
   {"tarih": "06.12.2026", "sicaklik_min": 0.9, "sicaklik_max": 12, "nem_yuzde": 71, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -3.945},
   {"tarih": "07.12.2026", "sicaklik_min": 0.1, "sicaklik_max": 10, "nem_yuzde": 49, "don_durumu": "İZLE (Portakal, min 0.1°C gece, ADVEKTİF)", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.57},
   {"tarih": "08.12.2026", "sicaklik_min": 1.6, "sicaklik_max": 11.2, "nem_yuzde": 51, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.495},
-  {"tarih": "09.12.2026", "sicaklik_min": 3.2, "sicaklik_max": 13.3, "nem_yuzde": 58, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.82}
+  {"tarih": "09.12.2026", "sicaklik_min": 3.2, "sicaklik_max": 13.3, "nem_yuzde": 58, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.82},
+  {"tarih": "10.12.2026", "sicaklik_min": 7.4, "sicaklik_max": 15.1, "nem_yuzde": 54, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -5.145}
 ]
