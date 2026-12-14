@@ -103,5 +103,12 @@
     "portakal_kaynak": "harmanapps.com, Antalya Hal Fiyat Listesi - Portakal (Sıkmalık) (tahmini/eski veri, 26.11.2026)",
     "nar_fiyat": "100 TL/kg",
     "nar_kaynak": "harmanapps.com, Antalya Hal Fiyat Listesi (tahmini/eski veri, 26.11.2026)"
+  },
+  {
+    "tarih": "14.12.2026",
+    "portakal_fiyat": "15-30 TL/kg",
+    "portakal_kaynak": "pazarmap.com, Antalya Hal Fiyat Listesi (04.12.2026)",
+    "nar_fiyat": "35-80 TL/kg",
+    "nar_kaynak": "tahmini veri, tarih belirsiz"
   }
 ]
