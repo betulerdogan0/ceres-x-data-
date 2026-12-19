@@ -101,5 +101,6 @@
   {"tarih": "15.12.2026", "sicaklik_min": 7.6, "sicaklik_max": 14.3, "nem_yuzde": 98, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -18.85},
   {"tarih": "16.12.2026", "sicaklik_min": 6.1, "sicaklik_max": 16.4, "nem_yuzde": 68, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -17.25},
   {"tarih": "17.12.2026", "sicaklik_min": 4.7, "sicaklik_max": 16.3, "nem_yuzde": 50, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -14.55},
-  {"tarih": "18.12.2026", "sicaklik_min": 8.1, "sicaklik_max": 18.8, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -14.55}
+  {"tarih": "18.12.2026", "sicaklik_min": 8.1, "sicaklik_max": 18.8, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -14.55},
+  {"tarih": "19.12.2026", "sicaklik_min": 8.7, "sicaklik_max": 17.8, "nem_yuzde": 71, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -13.65}
 ]
