@@ -1,111 +1,967 @@
 [
-  {"tarih": "07.09.2026", "sicaklik_min": 24, "sicaklik_max": 36, "nem_yuzde": 39, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "08.09.2026", "sicaklik_min": 21, "sicaklik_max": 34, "nem_yuzde": 23, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "09.09.2026", "sicaklik_min": 21, "sicaklik_max": 32, "nem_yuzde": 36, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "10.09.2026", "sicaklik_min": 22, "sicaklik_max": 32, "nem_yuzde": 44, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "11.09.2026", "sicaklik_min": 22.5, "sicaklik_max": 33.7, "nem_yuzde": 37, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "12.09.2026", "sicaklik_min": 22, "sicaklik_max": 35, "nem_yuzde": 32, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "13.09.2026", "sicaklik_min": 21, "sicaklik_max": 33, "nem_yuzde": 37, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "14.09.2026", "sicaklik_min": 21, "sicaklik_max": 31, "nem_yuzde": 46, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "15.09.2026", "sicaklik_min": 20, "sicaklik_max": 31, "nem_yuzde": 56, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "16.09.2026", "sicaklik_min": 19.2, "sicaklik_max": 31.7, "nem_yuzde": 51, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "17.09.2026", "sicaklik_min": 18, "sicaklik_max": 24, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "18.09.2026", "sicaklik_min": 21, "sicaklik_max": 30, "nem_yuzde": 62, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "19.09.2026", "sicaklik_min": 21, "sicaklik_max": 31, "nem_yuzde": 52, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "20.09.2026", "sicaklik_min": 21, "sicaklik_max": 31, "nem_yuzde": 57, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "21.09.2026", "sicaklik_min": 19.9, "sicaklik_max": 30.3, "nem_yuzde": 64, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "22.09.2026", "sicaklik_min": 19, "sicaklik_max": 28, "nem_yuzde": 73, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "23.09.2026", "sicaklik_min": 18, "sicaklik_max": 29, "nem_yuzde": 77, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "24.09.2026", "sicaklik_min": 17, "sicaklik_max": 28, "nem_yuzde": 68, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "25.09.2026", "sicaklik_min": 16, "sicaklik_max": 27, "nem_yuzde": 66, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "26.09.2026", "sicaklik_min": 19, "sicaklik_max": 28, "nem_yuzde": 49, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "27.09.2026", "sicaklik_min": 15, "sicaklik_max": 25, "nem_yuzde": 60, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "28.09.2026", "sicaklik_min": 17, "sicaklik_max": 26, "nem_yuzde": 70, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "29.09.2026", "sicaklik_min": 17, "sicaklik_max": 28, "nem_yuzde": 51, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "30.09.2026", "sicaklik_min": 15.5, "sicaklik_max": 27.5, "nem_yuzde": 68, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "01.10.2026", "sicaklik_min": 16, "sicaklik_max": 25, "nem_yuzde": 61, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "02.10.2026", "sicaklik_min": 16, "sicaklik_max": 22, "nem_yuzde": 67, "don_durumu": "yok", "catlama_durumu": "yok"},
-  {"tarih": "03.10.2026", "sicaklik_min": 15, "sicaklik_max": 23, "nem_yuzde": 63, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 10.98},
-  {"tarih": "04.10.2026", "sicaklik_min": 14, "sicaklik_max": 23, "nem_yuzde": 83, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 0.975},
-  {"tarih": "05.10.2026", "sicaklik_min": 15, "sicaklik_max": 25, "nem_yuzde": 59, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 1.675},
-  {"tarih": "06.10.2026", "sicaklik_min": 15.6, "sicaklik_max": 26.1, "nem_yuzde": 57, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": -0.925},
-  {"tarih": "07.10.2026", "sicaklik_min": 15, "sicaklik_max": 27, "nem_yuzde": 52, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 1.775},
-  {"tarih": "08.10.2026", "sicaklik_min": 15, "sicaklik_max": 26, "nem_yuzde": 59, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 0.875},
-  {"tarih": "09.10.2026", "sicaklik_min": 17, "sicaklik_max": 27, "nem_yuzde": 52, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 2.275},
-  {"tarih": "10.10.2026", "sicaklik_min": 17, "sicaklik_max": 28, "nem_yuzde": 41, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 2.275},
-  {"tarih": "11.10.2026", "sicaklik_min": 16.9, "sicaklik_max": 29.4, "nem_yuzde": 45, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 2.275},
-  {"tarih": "12.10.2026", "sicaklik_min": 14, "sicaklik_max": 24, "nem_yuzde": 83, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": -2.725},
-  {"tarih": "13.10.2026", "sicaklik_min": 15, "sicaklik_max": 24, "nem_yuzde": 73, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 0.975},
-  {"tarih": "14.10.2026", "sicaklik_min": 11.9, "sicaklik_max": 19.8, "nem_yuzde": 88, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": -46.225},
-  {"tarih": "15.10.2026", "sicaklik_min": 14, "sicaklik_max": 23, "nem_yuzde": 65, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 1.775},
-  {"tarih": "16.10.2026", "sicaklik_min": 13, "sicaklik_max": 23, "nem_yuzde": 75, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": 0.375},
-  {"tarih": "17.10.2026", "sicaklik_min": 10, "sicaklik_max": 21, "nem_yuzde": 100, "don_durumu": "yok", "catlama_durumu": "yok", "gunluk_acik_mm": -10.125, "su_acigi_14g_mm": -44.75},
-  {"tarih": "18.10.2026", "sicaklik_min": 12, "sicaklik_max": 22.6, "nem_yuzde": 47, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -43.95},
-  {"tarih": "19.10.2026", "sicaklik_min": 11.9, "sicaklik_max": 24.1, "nem_yuzde": 54, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -43.35},
-  {"tarih": "20.10.2026", "sicaklik_min": 13.9, "sicaklik_max": 24.3, "nem_yuzde": 58, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -40.15},
-  {"tarih": "21.10.2026", "sicaklik_min": 13.9, "sicaklik_max": 26, "nem_yuzde": 47, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -39.65},
-  {"tarih": "22.10.2026", "sicaklik_min": 14, "sicaklik_max": 26.6, "nem_yuzde": 42, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -38.25},
-  {"tarih": "23.10.2026", "sicaklik_min": 14.2, "sicaklik_max": 26.2, "nem_yuzde": 44, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -38.25},
-  {"tarih": "24.10.2026", "sicaklik_min": 12.9, "sicaklik_max": 25.8, "nem_yuzde": 56, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -38.25},
-  {"tarih": "25.10.2026", "sicaklik_min": 13.9, "sicaklik_max": 25.1, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -38.25},
-  {"tarih": "26.10.2026", "sicaklik_min": 13.1, "sicaklik_max": 23.3, "nem_yuzde": 61, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -37.55},
-  {"tarih": "27.10.2026", "sicaklik_min": 13.2, "sicaklik_max": 22.8, "nem_yuzde": 75, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -42.75},
-  {"tarih": "28.10.2026", "sicaklik_min": 12.7, "sicaklik_max": 19.9, "nem_yuzde": 80, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 4.25},
-  {"tarih": "29.10.2026", "sicaklik_min": 10.6, "sicaklik_max": 18.2, "nem_yuzde": 75, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -8.15},
-  {"tarih": "30.10.2026", "sicaklik_min": 12.5, "sicaklik_max": 22.6, "nem_yuzde": 67, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -6.25},
-  {"tarih": "31.10.2026", "sicaklik_min": 13.1, "sicaklik_max": 22.7, "nem_yuzde": 76, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 2.15},
-  {"tarih": "01.11.2026", "sicaklik_min": 12.6, "sicaklik_max": 21.7, "nem_yuzde": 71, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -1.425},
-  {"tarih": "02.11.2026", "sicaklik_min": 12.8, "sicaklik_max": 23.4, "nem_yuzde": 70, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -2.8},
-  {"tarih": "03.11.2026", "sicaklik_min": 11.9, "sicaklik_max": 24.1, "nem_yuzde": 72, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -8.075},
-  {"tarih": "04.11.2026", "sicaklik_min": 13, "sicaklik_max": 23.7, "nem_yuzde": 60, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -12.65},
-  {"tarih": "05.11.2026", "sicaklik_min": 13, "sicaklik_max": 23.3, "nem_yuzde": 58, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -14.025},
-  {"tarih": "06.11.2026", "sicaklik_min": 11.2, "sicaklik_max": 22, "nem_yuzde": 59, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -19.2},
-  {"tarih": "07.11.2026", "sicaklik_min": 10.2, "sicaklik_max": 21, "nem_yuzde": 52, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -15.95},
-  {"tarih": "08.11.2026", "sicaklik_min": 8.2, "sicaklik_max": 19.9, "nem_yuzde": 35, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -21.15},
-  {"tarih": "09.11.2026", "sicaklik_min": 10.4, "sicaklik_max": 18.9, "nem_yuzde": 48, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -17.825},
-  {"tarih": "10.11.2026", "sicaklik_min": 9.6, "sicaklik_max": 18.6, "nem_yuzde": 69, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -15.6},
-  {"tarih": "11.11.2026", "sicaklik_min": 11, "sicaklik_max": 20.7, "nem_yuzde": 73, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -15.075},
-  {"tarih": "12.11.2026", "sicaklik_min": 13.4, "sicaklik_max": 21.6, "nem_yuzde": 77, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -6.15},
-  {"tarih": "13.11.2026", "sicaklik_min": 12.4, "sicaklik_max": 23.6, "nem_yuzde": 83, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -8.725},
-  {"tarih": "14.11.2026", "sicaklik_min": 12.6, "sicaklik_max": 23.6, "nem_yuzde": 64, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -6.2},
-  {"tarih": "15.11.2026", "sicaklik_min": 12.4, "sicaklik_max": 24, "nem_yuzde": 62, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -3.3},
-  {"tarih": "16.11.2026", "sicaklik_min": 12.4, "sicaklik_max": 23.5, "nem_yuzde": 57, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -1.9},
-  {"tarih": "17.11.2026", "sicaklik_min": 9.7, "sicaklik_max": 23.1, "nem_yuzde": 73, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 1.6},
-  {"tarih": "18.11.2026", "sicaklik_min": 10.9, "sicaklik_max": 22.5, "nem_yuzde": 63, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 3.8},
-  {"tarih": "19.11.2026", "sicaklik_min": 13, "sicaklik_max": 24.7, "nem_yuzde": 63, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 3.2},
-  {"tarih": "20.11.2026", "sicaklik_min": 13.6, "sicaklik_max": 24.2, "nem_yuzde": 72, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 7.4},
-  {"tarih": "21.11.2026", "sicaklik_min": 13.6, "sicaklik_max": 24.7, "nem_yuzde": 80, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 3.6},
-  {"tarih": "22.11.2026", "sicaklik_min": 11.4, "sicaklik_max": 23.2, "nem_yuzde": 45, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 3.6},
-  {"tarih": "23.11.2026", "sicaklik_min": 12.5, "sicaklik_max": 22.5, "nem_yuzde": 45, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 3.6},
-  {"tarih": "24.11.2026", "sicaklik_min": 11.9, "sicaklik_max": 24.1, "nem_yuzde": 68, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 6.4},
-  {"tarih": "25.11.2026", "sicaklik_min": 9.3, "sicaklik_max": 21.4, "nem_yuzde": 36, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 6.4},
-  {"tarih": "26.11.2026", "sicaklik_min": 9.6, "sicaklik_max": 20.8, "nem_yuzde": 47, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 9.4},
-  {"tarih": "27.11.2026", "sicaklik_min": 9.9, "sicaklik_max": 21.1, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 11.0},
-  {"tarih": "28.11.2026", "sicaklik_min": 10.9, "sicaklik_max": 21.3, "nem_yuzde": 42, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 11.5},
-  {"tarih": "29.11.2026", "sicaklik_min": 11.4, "sicaklik_max": 22.1, "nem_yuzde": 60, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 11.7},
-  {"tarih": "30.11.2026", "sicaklik_min": 10.2, "sicaklik_max": 15.6, "nem_yuzde": 85, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 6.4},
-  {"tarih": "01.12.2026", "sicaklik_min": 10.6, "sicaklik_max": 18.9, "nem_yuzde": 63, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 3.28},
-  {"tarih": "02.12.2026", "sicaklik_min": 8.5, "sicaklik_max": 17.7, "nem_yuzde": 74, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 2.76},
-  {"tarih": "03.12.2026", "sicaklik_min": 7.4, "sicaklik_max": 15.2, "nem_yuzde": 81, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 0.73},
-  {"tarih": "04.12.2026", "sicaklik_min": 7.5, "sicaklik_max": 16.6, "nem_yuzde": 73, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 0.405},
-  {"tarih": "05.12.2026", "sicaklik_min": 8.9, "sicaklik_max": 16.2, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": 2.98},
-  {"tarih": "06.12.2026", "sicaklik_min": 0.9, "sicaklik_max": 12, "nem_yuzde": 71, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -3.945},
-  {"tarih": "07.12.2026", "sicaklik_min": 0.1, "sicaklik_max": 10, "nem_yuzde": 49, "don_durumu": "İZLE (Portakal, min 0.1°C gece, ADVEKTİF)", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.57},
-  {"tarih": "08.12.2026", "sicaklik_min": 1.6, "sicaklik_max": 11.2, "nem_yuzde": 51, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.495},
-  {"tarih": "09.12.2026", "sicaklik_min": 3.2, "sicaklik_max": 13.3, "nem_yuzde": 58, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -4.82},
-  {"tarih": "10.12.2026", "sicaklik_min": 7.4, "sicaklik_max": 15.1, "nem_yuzde": 54, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -5.145},
-  {"tarih": "11.12.2026", "sicaklik_min": 8.9, "sicaklik_max": 17.9, "nem_yuzde": 89, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -10.77},
-  {"tarih": "12.12.2026", "sicaklik_min": 8.5, "sicaklik_max": 14.2, "nem_yuzde": 88, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -16.595},
-  {"tarih": "13.12.2026", "sicaklik_min": 6.7, "sicaklik_max": 15.1, "nem_yuzde": 99, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -25.02},
-  {"tarih": "14.12.2026", "sicaklik_min": 8.4, "sicaklik_max": 16.9, "nem_yuzde": 61, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -21.045},
-  {"tarih": "15.12.2026", "sicaklik_min": 7.6, "sicaklik_max": 14.3, "nem_yuzde": 98, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -18.85},
-  {"tarih": "16.12.2026", "sicaklik_min": 6.1, "sicaklik_max": 16.4, "nem_yuzde": 68, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -17.25},
-  {"tarih": "17.12.2026", "sicaklik_min": 4.7, "sicaklik_max": 16.3, "nem_yuzde": 50, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -14.55},
-  {"tarih": "18.12.2026", "sicaklik_min": 8.1, "sicaklik_max": 18.8, "nem_yuzde": 55, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -14.55},
-  {"tarih": "19.12.2026", "sicaklik_min": 8.7, "sicaklik_max": 17.8, "nem_yuzde": 71, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -13.65},
-  {"tarih": "20.12.2026", "sicaklik_min": 7.4, "sicaklik_max": 18.3, "nem_yuzde": 77, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -7.05},
-  {"tarih": "21.12.2026", "sicaklik_min": 8.4, "sicaklik_max": 18.7, "nem_yuzde": 75, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -6.75},
-  {"tarih": "22.12.2026", "sicaklik_min": 8.2, "sicaklik_max": 17.7, "nem_yuzde": 82, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -8.75},
-  {"tarih": "23.12.2026", "sicaklik_min": 11, "sicaklik_max": 19.4, "nem_yuzde": 57, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -8.75},
-  {"tarih": "24.12.2026", "sicaklik_min": 13.1, "sicaklik_max": 21.8, "nem_yuzde": 37, "don_durumu": "yok", "catlama_durumu": "yok", "su_acigi_14g_mm": -8.75}
+  {
+    "tarih": "07.09.2026",
+    "sicaklik_min": 24,
+    "sicaklik_max": 36,
+    "nem_yuzde": 39,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "08.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 34,
+    "nem_yuzde": 23,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "09.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 32,
+    "nem_yuzde": 36,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "10.09.2026",
+    "sicaklik_min": 22,
+    "sicaklik_max": 32,
+    "nem_yuzde": 44,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "11.09.2026",
+    "sicaklik_min": 22.5,
+    "sicaklik_max": 33.7,
+    "nem_yuzde": 37,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "12.09.2026",
+    "sicaklik_min": 22,
+    "sicaklik_max": 35,
+    "nem_yuzde": 32,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "13.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 33,
+    "nem_yuzde": 37,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "14.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 31,
+    "nem_yuzde": 46,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "15.09.2026",
+    "sicaklik_min": 20,
+    "sicaklik_max": 31,
+    "nem_yuzde": 56,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "16.09.2026",
+    "sicaklik_min": 19.2,
+    "sicaklik_max": 31.7,
+    "nem_yuzde": 51,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "17.09.2026",
+    "sicaklik_min": 18,
+    "sicaklik_max": 24,
+    "nem_yuzde": 55,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "18.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 30,
+    "nem_yuzde": 62,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "19.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 31,
+    "nem_yuzde": 52,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "20.09.2026",
+    "sicaklik_min": 21,
+    "sicaklik_max": 31,
+    "nem_yuzde": 57,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "21.09.2026",
+    "sicaklik_min": 19.9,
+    "sicaklik_max": 30.3,
+    "nem_yuzde": 64,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "22.09.2026",
+    "sicaklik_min": 19,
+    "sicaklik_max": 28,
+    "nem_yuzde": 73,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "23.09.2026",
+    "sicaklik_min": 18,
+    "sicaklik_max": 29,
+    "nem_yuzde": 77,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "24.09.2026",
+    "sicaklik_min": 17,
+    "sicaklik_max": 28,
+    "nem_yuzde": 68,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "25.09.2026",
+    "sicaklik_min": 16,
+    "sicaklik_max": 27,
+    "nem_yuzde": 66,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "26.09.2026",
+    "sicaklik_min": 19,
+    "sicaklik_max": 28,
+    "nem_yuzde": 49,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "27.09.2026",
+    "sicaklik_min": 15,
+    "sicaklik_max": 25,
+    "nem_yuzde": 60,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "28.09.2026",
+    "sicaklik_min": 17,
+    "sicaklik_max": 26,
+    "nem_yuzde": 70,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "29.09.2026",
+    "sicaklik_min": 17,
+    "sicaklik_max": 28,
+    "nem_yuzde": 51,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "30.09.2026",
+    "sicaklik_min": 15.5,
+    "sicaklik_max": 27.5,
+    "nem_yuzde": 68,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "01.10.2026",
+    "sicaklik_min": 16,
+    "sicaklik_max": 25,
+    "nem_yuzde": 61,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "02.10.2026",
+    "sicaklik_min": 16,
+    "sicaklik_max": 22,
+    "nem_yuzde": 67,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok"
+  },
+  {
+    "tarih": "03.10.2026",
+    "sicaklik_min": 15,
+    "sicaklik_max": 23,
+    "nem_yuzde": 63,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 10.98
+  },
+  {
+    "tarih": "04.10.2026",
+    "sicaklik_min": 14,
+    "sicaklik_max": 23,
+    "nem_yuzde": 83,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 0.975
+  },
+  {
+    "tarih": "05.10.2026",
+    "sicaklik_min": 15,
+    "sicaklik_max": 25,
+    "nem_yuzde": 59,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 1.675
+  },
+  {
+    "tarih": "06.10.2026",
+    "sicaklik_min": 15.6,
+    "sicaklik_max": 26.1,
+    "nem_yuzde": 57,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": -0.925
+  },
+  {
+    "tarih": "07.10.2026",
+    "sicaklik_min": 15,
+    "sicaklik_max": 27,
+    "nem_yuzde": 52,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 1.775
+  },
+  {
+    "tarih": "08.10.2026",
+    "sicaklik_min": 15,
+    "sicaklik_max": 26,
+    "nem_yuzde": 59,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 0.875
+  },
+  {
+    "tarih": "09.10.2026",
+    "sicaklik_min": 17,
+    "sicaklik_max": 27,
+    "nem_yuzde": 52,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 2.275
+  },
+  {
+    "tarih": "10.10.2026",
+    "sicaklik_min": 17,
+    "sicaklik_max": 28,
+    "nem_yuzde": 41,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 2.275
+  },
+  {
+    "tarih": "11.10.2026",
+    "sicaklik_min": 16.9,
+    "sicaklik_max": 29.4,
+    "nem_yuzde": 45,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 2.275
+  },
+  {
+    "tarih": "12.10.2026",
+    "sicaklik_min": 14,
+    "sicaklik_max": 24,
+    "nem_yuzde": 83,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": -2.725
+  },
+  {
+    "tarih": "13.10.2026",
+    "sicaklik_min": 15,
+    "sicaklik_max": 24,
+    "nem_yuzde": 73,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 0.975
+  },
+  {
+    "tarih": "14.10.2026",
+    "sicaklik_min": 11.9,
+    "sicaklik_max": 19.8,
+    "nem_yuzde": 88,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": -46.225
+  },
+  {
+    "tarih": "15.10.2026",
+    "sicaklik_min": 14,
+    "sicaklik_max": 23,
+    "nem_yuzde": 65,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 1.775
+  },
+  {
+    "tarih": "16.10.2026",
+    "sicaklik_min": 13,
+    "sicaklik_max": 23,
+    "nem_yuzde": 75,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": 0.375
+  },
+  {
+    "tarih": "17.10.2026",
+    "sicaklik_min": 10,
+    "sicaklik_max": 21,
+    "nem_yuzde": 100,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "gunluk_acik_mm": -10.125,
+    "su_acigi_14g_mm": -44.75
+  },
+  {
+    "tarih": "18.10.2026",
+    "sicaklik_min": 12,
+    "sicaklik_max": 22.6,
+    "nem_yuzde": 47,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -43.95
+  },
+  {
+    "tarih": "19.10.2026",
+    "sicaklik_min": 11.9,
+    "sicaklik_max": 24.1,
+    "nem_yuzde": 54,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -43.35
+  },
+  {
+    "tarih": "20.10.2026",
+    "sicaklik_min": 13.9,
+    "sicaklik_max": 24.3,
+    "nem_yuzde": 58,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -40.15
+  },
+  {
+    "tarih": "21.10.2026",
+    "sicaklik_min": 13.9,
+    "sicaklik_max": 26,
+    "nem_yuzde": 47,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -39.65
+  },
+  {
+    "tarih": "22.10.2026",
+    "sicaklik_min": 14,
+    "sicaklik_max": 26.6,
+    "nem_yuzde": 42,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -38.25
+  },
+  {
+    "tarih": "23.10.2026",
+    "sicaklik_min": 14.2,
+    "sicaklik_max": 26.2,
+    "nem_yuzde": 44,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -38.25
+  },
+  {
+    "tarih": "24.10.2026",
+    "sicaklik_min": 12.9,
+    "sicaklik_max": 25.8,
+    "nem_yuzde": 56,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -38.25
+  },
+  {
+    "tarih": "25.10.2026",
+    "sicaklik_min": 13.9,
+    "sicaklik_max": 25.1,
+    "nem_yuzde": 55,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -38.25
+  },
+  {
+    "tarih": "26.10.2026",
+    "sicaklik_min": 13.1,
+    "sicaklik_max": 23.3,
+    "nem_yuzde": 61,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -37.55
+  },
+  {
+    "tarih": "27.10.2026",
+    "sicaklik_min": 13.2,
+    "sicaklik_max": 22.8,
+    "nem_yuzde": 75,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -42.75
+  },
+  {
+    "tarih": "28.10.2026",
+    "sicaklik_min": 12.7,
+    "sicaklik_max": 19.9,
+    "nem_yuzde": 80,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 4.25
+  },
+  {
+    "tarih": "29.10.2026",
+    "sicaklik_min": 10.6,
+    "sicaklik_max": 18.2,
+    "nem_yuzde": 75,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -8.15
+  },
+  {
+    "tarih": "30.10.2026",
+    "sicaklik_min": 12.5,
+    "sicaklik_max": 22.6,
+    "nem_yuzde": 67,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -6.25
+  },
+  {
+    "tarih": "31.10.2026",
+    "sicaklik_min": 13.1,
+    "sicaklik_max": 22.7,
+    "nem_yuzde": 76,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 2.15
+  },
+  {
+    "tarih": "01.11.2026",
+    "sicaklik_min": 12.6,
+    "sicaklik_max": 21.7,
+    "nem_yuzde": 71,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -1.425
+  },
+  {
+    "tarih": "02.11.2026",
+    "sicaklik_min": 12.8,
+    "sicaklik_max": 23.4,
+    "nem_yuzde": 70,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -2.8
+  },
+  {
+    "tarih": "03.11.2026",
+    "sicaklik_min": 11.9,
+    "sicaklik_max": 24.1,
+    "nem_yuzde": 72,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -8.075
+  },
+  {
+    "tarih": "04.11.2026",
+    "sicaklik_min": 13,
+    "sicaklik_max": 23.7,
+    "nem_yuzde": 60,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -12.65
+  },
+  {
+    "tarih": "05.11.2026",
+    "sicaklik_min": 13,
+    "sicaklik_max": 23.3,
+    "nem_yuzde": 58,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -14.025
+  },
+  {
+    "tarih": "06.11.2026",
+    "sicaklik_min": 11.2,
+    "sicaklik_max": 22,
+    "nem_yuzde": 59,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -19.2
+  },
+  {
+    "tarih": "07.11.2026",
+    "sicaklik_min": 10.2,
+    "sicaklik_max": 21,
+    "nem_yuzde": 52,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -15.95
+  },
+  {
+    "tarih": "08.11.2026",
+    "sicaklik_min": 8.2,
+    "sicaklik_max": 19.9,
+    "nem_yuzde": 35,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -21.15
+  },
+  {
+    "tarih": "09.11.2026",
+    "sicaklik_min": 10.4,
+    "sicaklik_max": 18.9,
+    "nem_yuzde": 48,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -17.825
+  },
+  {
+    "tarih": "10.11.2026",
+    "sicaklik_min": 9.6,
+    "sicaklik_max": 18.6,
+    "nem_yuzde": 69,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -15.6
+  },
+  {
+    "tarih": "11.11.2026",
+    "sicaklik_min": 11,
+    "sicaklik_max": 20.7,
+    "nem_yuzde": 73,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -15.075
+  },
+  {
+    "tarih": "12.11.2026",
+    "sicaklik_min": 13.4,
+    "sicaklik_max": 21.6,
+    "nem_yuzde": 77,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -6.15
+  },
+  {
+    "tarih": "13.11.2026",
+    "sicaklik_min": 12.4,
+    "sicaklik_max": 23.6,
+    "nem_yuzde": 83,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -8.725
+  },
+  {
+    "tarih": "14.11.2026",
+    "sicaklik_min": 12.6,
+    "sicaklik_max": 23.6,
+    "nem_yuzde": 64,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -6.2
+  },
+  {
+    "tarih": "15.11.2026",
+    "sicaklik_min": 12.4,
+    "sicaklik_max": 24,
+    "nem_yuzde": 62,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -3.3
+  },
+  {
+    "tarih": "16.11.2026",
+    "sicaklik_min": 12.4,
+    "sicaklik_max": 23.5,
+    "nem_yuzde": 57,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -1.9
+  },
+  {
+    "tarih": "17.11.2026",
+    "sicaklik_min": 9.7,
+    "sicaklik_max": 23.1,
+    "nem_yuzde": 73,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 1.6
+  },
+  {
+    "tarih": "18.11.2026",
+    "sicaklik_min": 10.9,
+    "sicaklik_max": 22.5,
+    "nem_yuzde": 63,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 3.8
+  },
+  {
+    "tarih": "19.11.2026",
+    "sicaklik_min": 13,
+    "sicaklik_max": 24.7,
+    "nem_yuzde": 63,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 3.2
+  },
+  {
+    "tarih": "20.11.2026",
+    "sicaklik_min": 13.6,
+    "sicaklik_max": 24.2,
+    "nem_yuzde": 72,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 7.4
+  },
+  {
+    "tarih": "21.11.2026",
+    "sicaklik_min": 13.6,
+    "sicaklik_max": 24.7,
+    "nem_yuzde": 80,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 3.6
+  },
+  {
+    "tarih": "22.11.2026",
+    "sicaklik_min": 11.4,
+    "sicaklik_max": 23.2,
+    "nem_yuzde": 45,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 3.6
+  },
+  {
+    "tarih": "23.11.2026",
+    "sicaklik_min": 12.5,
+    "sicaklik_max": 22.5,
+    "nem_yuzde": 45,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 3.6
+  },
+  {
+    "tarih": "24.11.2026",
+    "sicaklik_min": 11.9,
+    "sicaklik_max": 24.1,
+    "nem_yuzde": 68,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 6.4
+  },
+  {
+    "tarih": "25.11.2026",
+    "sicaklik_min": 9.3,
+    "sicaklik_max": 21.4,
+    "nem_yuzde": 36,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 6.4
+  },
+  {
+    "tarih": "26.11.2026",
+    "sicaklik_min": 9.6,
+    "sicaklik_max": 20.8,
+    "nem_yuzde": 47,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 9.4
+  },
+  {
+    "tarih": "27.11.2026",
+    "sicaklik_min": 9.9,
+    "sicaklik_max": 21.1,
+    "nem_yuzde": 55,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 11.0
+  },
+  {
+    "tarih": "28.11.2026",
+    "sicaklik_min": 10.9,
+    "sicaklik_max": 21.3,
+    "nem_yuzde": 42,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 11.5
+  },
+  {
+    "tarih": "29.11.2026",
+    "sicaklik_min": 11.4,
+    "sicaklik_max": 22.1,
+    "nem_yuzde": 60,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 11.7
+  },
+  {
+    "tarih": "30.11.2026",
+    "sicaklik_min": 10.2,
+    "sicaklik_max": 15.6,
+    "nem_yuzde": 85,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 6.4
+  },
+  {
+    "tarih": "01.12.2026",
+    "sicaklik_min": 10.6,
+    "sicaklik_max": 18.9,
+    "nem_yuzde": 63,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 3.28
+  },
+  {
+    "tarih": "02.12.2026",
+    "sicaklik_min": 8.5,
+    "sicaklik_max": 17.7,
+    "nem_yuzde": 74,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 2.76
+  },
+  {
+    "tarih": "03.12.2026",
+    "sicaklik_min": 7.4,
+    "sicaklik_max": 15.2,
+    "nem_yuzde": 81,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 0.73
+  },
+  {
+    "tarih": "04.12.2026",
+    "sicaklik_min": 7.5,
+    "sicaklik_max": 16.6,
+    "nem_yuzde": 73,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 0.405
+  },
+  {
+    "tarih": "05.12.2026",
+    "sicaklik_min": 8.9,
+    "sicaklik_max": 16.2,
+    "nem_yuzde": 55,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": 2.98
+  },
+  {
+    "tarih": "06.12.2026",
+    "sicaklik_min": 0.9,
+    "sicaklik_max": 12,
+    "nem_yuzde": 71,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -3.945
+  },
+  {
+    "tarih": "07.12.2026",
+    "sicaklik_min": 0.1,
+    "sicaklik_max": 10,
+    "nem_yuzde": 49,
+    "don_durumu": "İZLE (Portakal, min 0.1°C gece, ADVEKTİF)",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -4.57
+  },
+  {
+    "tarih": "08.12.2026",
+    "sicaklik_min": 1.6,
+    "sicaklik_max": 11.2,
+    "nem_yuzde": 51,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -4.495
+  },
+  {
+    "tarih": "09.12.2026",
+    "sicaklik_min": 3.2,
+    "sicaklik_max": 13.3,
+    "nem_yuzde": 58,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -4.82
+  },
+  {
+    "tarih": "10.12.2026",
+    "sicaklik_min": 7.4,
+    "sicaklik_max": 15.1,
+    "nem_yuzde": 54,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -5.145
+  },
+  {
+    "tarih": "11.12.2026",
+    "sicaklik_min": 8.9,
+    "sicaklik_max": 17.9,
+    "nem_yuzde": 89,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -10.77
+  },
+  {
+    "tarih": "12.12.2026",
+    "sicaklik_min": 8.5,
+    "sicaklik_max": 14.2,
+    "nem_yuzde": 88,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -16.595
+  },
+  {
+    "tarih": "13.12.2026",
+    "sicaklik_min": 6.7,
+    "sicaklik_max": 15.1,
+    "nem_yuzde": 99,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -25.02
+  },
+  {
+    "tarih": "14.12.2026",
+    "sicaklik_min": 8.4,
+    "sicaklik_max": 16.9,
+    "nem_yuzde": 61,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -21.045
+  },
+  {
+    "tarih": "15.12.2026",
+    "sicaklik_min": 7.6,
+    "sicaklik_max": 14.3,
+    "nem_yuzde": 98,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -18.85
+  },
+  {
+    "tarih": "16.12.2026",
+    "sicaklik_min": 6.1,
+    "sicaklik_max": 16.4,
+    "nem_yuzde": 68,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -17.25
+  },
+  {
+    "tarih": "17.12.2026",
+    "sicaklik_min": 4.7,
+    "sicaklik_max": 16.3,
+    "nem_yuzde": 50,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -14.55
+  },
+  {
+    "tarih": "18.12.2026",
+    "sicaklik_min": 8.1,
+    "sicaklik_max": 18.8,
+    "nem_yuzde": 55,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -14.55
+  },
+  {
+    "tarih": "19.12.2026",
+    "sicaklik_min": 8.7,
+    "sicaklik_max": 17.8,
+    "nem_yuzde": 71,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -13.65
+  },
+  {
+    "tarih": "20.12.2026",
+    "sicaklik_min": 7.4,
+    "sicaklik_max": 18.3,
+    "nem_yuzde": 77,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -7.05
+  },
+  {
+    "tarih": "21.12.2026",
+    "sicaklik_min": 8.4,
+    "sicaklik_max": 18.7,
+    "nem_yuzde": 75,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -6.75
+  },
+  {
+    "tarih": "22.12.2026",
+    "sicaklik_min": 8.2,
+    "sicaklik_max": 17.7,
+    "nem_yuzde": 82,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -8.75
+  },
+  {
+    "tarih": "23.12.2026",
+    "sicaklik_min": 11,
+    "sicaklik_max": 19.4,
+    "nem_yuzde": 57,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -8.75
+  },
+  {
+    "tarih": "24.12.2026",
+    "sicaklik_min": 13.1,
+    "sicaklik_max": 21.8,
+    "nem_yuzde": 37,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -8.75
+  },
+  {
+    "tarih": "25.12.2026",
+    "sicaklik_min": 9.1,
+    "sicaklik_max": 19.3,
+    "nem_yuzde": 88,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -4.65
+  }
 ]
