@@ -963,5 +963,14 @@
     "don_durumu": "yok",
     "catlama_durumu": "yok",
     "su_acigi_14g_mm": -4.65
+  },
+  {
+    "tarih": "26.12.2026",
+    "sicaklik_min": 8.6,
+    "sicaklik_max": 16.1,
+    "nem_yuzde": 79,
+    "don_durumu": "yok",
+    "catlama_durumu": "yok",
+    "su_acigi_14g_mm": -5.025
   }
 ]
